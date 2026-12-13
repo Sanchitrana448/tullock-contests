@@ -1,5 +1,7 @@
 # Best response dynamics in Tullock contests
 
+[![tests](https://github.com/Sanchitrana448/tullock-contests/actions/workflows/ci.yml/badge.svg)](https://github.com/Sanchitrana448/tullock-contests/actions/workflows/ci.yml)
+
 Simulation code for my MSc dissertation on whether players in a Tullock
 contest actually reach the Nash equilibria that theory says exist.
 
@@ -56,6 +58,8 @@ picks up where it left off; delete that directory to force a clean run.
 ```bash
 pytest
 ```
+
+CI runs the same suite on every push, on Python 3.11 with the pinned versions in `requirements.txt`.
 
 `tests/test_validation.py` is the one that matters for trusting the rest: it
 checks the simulation against Tullock's closed form `x* = V(n-1)/n^2`.

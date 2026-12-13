@@ -1,4 +1,6 @@
-numpy>=1.24
-scipy>=1.10
-matplotlib>=3.7
-pytest>=7.0
+# Pinned to the versions the test suite passes with, so the experiments
+# reproduce the same numbers on a fresh install.
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+pytest==9.2.0
